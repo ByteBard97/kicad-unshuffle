@@ -1,0 +1,31 @@
+# Build artifacts
+/target/
+node_modules/
+ui/dist/
+ui/src-tauri/gen/
+
+# Dev artifacts — never commit these
+test-screenshots/
+concepts/
+*.zip
+
+# Large images — keep only webp in docs/images
+*.png
+!ui/src-tauri/icons/*.png
+docs/images/*.png
+kicad-unshuffle-logo*.png
+Gemini_Generated_Image_*.png
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.tmp
+/tmp/
+
+# Test data too large for git
+test-fixtures/scenario1-pcb-merge/

@@ -1,0 +1,67 @@
+(kicad_pcb
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(general
+		(thickness 1.6)
+		(legacy_teardrops no)
+	)
+	(paper "A4")
+	(layers
+		(0 "F.Cu" signal)
+		(2 "B.Cu" signal)
+	)
+	(net 0 "")
+	(net 1 "GND")
+	(net 2 "VCC")
+	(footprint "Package_0402:R_0402"
+		(layer "F.Cu")
+		(uuid "fp-r1-uuid")
+		(at 12.0 22.0)
+		(property "Reference" "R1"
+			(at 0 -1 0)
+			(layer "F.SilkS")
+		)
+		(property "Value" "10K"
+			(at 0 1 0)
+			(layer "F.Fab")
+		)
+	)
+	(footprint "Package_0402:R_0402"
+		(layer "F.Cu")
+		(uuid "fp-r2-uuid")
+		(at 50.0 30.0)
+		(property "Reference" "R2"
+			(at 0 -1 0)
+			(layer "F.SilkS")
+		)
+		(property "Value" "4.7K"
+			(at 0 1 0)
+			(layer "F.Fab")
+		)
+	)
+	(segment
+		(start 10.0 20.0)
+		(end 15.0 20.0)
+		(width 0.2)
+		(layer "F.Cu")
+		(net 1)
+		(uuid "seg-1-uuid")
+	)
+	(segment
+		(start 50.0 30.0)
+		(end 55.0 30.0)
+		(width 0.2)
+		(layer "F.Cu")
+		(net 2)
+		(uuid "seg-2-uuid")
+	)
+	(segment
+		(start 12.0 22.0)
+		(end 18.0 22.0)
+		(width 0.2)
+		(layer "F.Cu")
+		(net 1)
+		(uuid "seg-3-ours-uuid")
+	)
+)

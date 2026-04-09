@@ -1,0 +1,12 @@
+# kicad-unshuffle default sort configuration
+# Optimized for merge-friendly diffs in team collaboration
+
+# Coordinate rounding grid in mm.
+grid_mm = 0.01
+
+# Override any built-in sort rule by adding a section here.
+# Available key types: coordinate, reference, name, numeric, layer_then_coordinate, raw
+#
+# Example: sort footprints by reference designator instead of coordinate:
+# [sort_rules.footprint]
+# key = "reference"

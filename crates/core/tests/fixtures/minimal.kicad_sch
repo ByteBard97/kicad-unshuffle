@@ -1,0 +1,54 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "bc366f81-f12c-49f6-997f-6b731746030a")
+	(paper "A4")
+	(lib_symbols
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 100.0 50.0 0)
+		(uuid "1111-aaaa")
+		(property "Reference" "R2"
+			(at 100.0 48.0 0)
+		)
+		(property "Value" "10K"
+			(at 100.0 52.0 0)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 50.0 30.0 0)
+		(uuid "2222-bbbb")
+		(property "Reference" "R1"
+			(at 50.0 28.0 0)
+		)
+		(property "Value" "4.7K"
+			(at 50.0 32.0 0)
+		)
+	)
+	(wire
+		(pts
+			(xy 100.0 55.0)
+			(xy 100.0 60.0)
+		)
+		(uuid "3333-cccc")
+	)
+	(wire
+		(pts
+			(xy 50.0 35.0)
+			(xy 50.0 40.0)
+		)
+		(uuid "4444-dddd")
+	)
+	(junction
+		(at 50.0 40.0)
+		(uuid "5555-eeee")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)
